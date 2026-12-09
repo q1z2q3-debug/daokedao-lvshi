@@ -27,7 +27,7 @@
 - 索引：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-lvshi/main/book/index.json
 - 逐篇源文：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-lvshi/main/book/ascii/LS001.md … LS053.md
 - 站点卷首：https://q1z2q3-debug.github.io/daokedao-lvshi/book.html
-- 版本：v0.1.11；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
+- 版本：v0.1.12；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
 
 ## 逐篇（源文）
 
@@ -46,4 +46,8 @@
 - LS007 卷二·尊师— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-lvshi/main/book/ascii/LS007.md
 - LS008 卷二·荡兵— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-lvshi/main/book/ascii/LS008.md
 - LS009 卷二·论威— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-lvshi/main/book/ascii/LS009.md
-- LS010 卷二·顺民— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-lvshi/main/book/ascii/LS010.md
+- LS010 卷二·简选— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-lvshi/main/book/ascii/LS010.md
+
+### 卷三（1 章）
+
+- LS011 卷三·节丧— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-lvshi/main/book/ascii/LS011.md
