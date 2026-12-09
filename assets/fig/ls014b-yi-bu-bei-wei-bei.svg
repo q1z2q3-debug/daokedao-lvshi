@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">长见：五验</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">智所以相过，以其长见与短见也</text>
+  <rect x="44" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="155" font-size="11.5" fill="#9A4B2A">一　以未来律己</text>
+  <text x="58" y="175" font-size="11" fill="#3A322A">文王封苋譆，遣申侯伯</text>
+  <rect x="272" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="155" font-size="11.5" fill="#9A4B2A">二　以未来律物</text>
+  <text x="286" y="175" font-size="11" fill="#3A322A">师旷耻不调之钟</text>
+  <rect x="500" y="136" width="216" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="155" font-size="11.5" fill="#9A4B2A">三　互为预言</text>
+  <text x="514" y="175" font-size="11" fill="#3A322A">齐鲁二十四世与三十四世</text>
+  <text x="258" y="170" font-size="13" fill="#C9BFAC">→</text>
+  <text x="488" y="170" font-size="13" fill="#C9BFAC">→</text>
+
+  <text x="44" y="216" font-size="12" fill="#9A4B2A" letter-spacing="2">智慧是时间的长度</text>
+  <text x="44" y="238" font-size="11.5" fill="#3A322A">今之于古也，犹古之于后世也</text>
+  <text x="44" y="258" font-size="11.5" fill="#3A322A">后世有圣人，将以非不穀</text>
+  <text x="44" y="278" font-size="11.5" fill="#3A322A">臣窃为君耻之</text>
+  <text x="44" y="298" font-size="11.5" fill="#3A322A">此吴起之所先见而泣也</text>
+  <rect x="44" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="344" font-size="11.5" fill="#9A4B2A">看见而不被信</text>
+  <text x="58" y="364" font-size="11" fill="#3A322A">公叔荐鞅，魏王以为悖</text>
+  <text x="58" y="384" font-size="11" fill="#8A7E6D">秦果用强，魏果用弱</text>
+  <rect x="396" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="344" font-size="11.5" fill="#9A4B2A">题眼</text>
+  <text x="410" y="364" font-size="11" fill="#3A322A">以不悖为悖</text>
+  <text x="410" y="384" font-size="11" fill="#8A7E6D">病在分不清哪是不荒谬</text>
+
+  <text x="44" y="418" font-size="11" fill="#8A7E6D">无验之见，不算长见。</text>
+
+  <line x1="44" y1="432" x2="716" y2="432" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="456" font-size="15.5" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">以不悖为悖</text>
+  <text x="380" y="478" font-size="12" fill="#7C6D5C" text-anchor="middle">LS014 · 卷三 十二纪·冬 · 仲冬纪·长见</text>
+</svg>
