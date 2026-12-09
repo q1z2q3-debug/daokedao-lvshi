@@ -6,7 +6,7 @@
  "license": "CC BY-NC-SA 4.0",
  "author": "润泽（Runze）",
  "full": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-lvshi/main/book/FULL.md",
- "full_bytes": 15815,
+ "full_bytes": 15942,
  "section_total": 14,
  "sections": [
   "章旨",
@@ -49,7 +49,7 @@
    "fig_height": 540,
    "story_min_height": 1560,
    "full_start": 970,
-   "full_end": 15815,
+   "full_end": 15942,
    "sections_index": [
     {
      "no": "一",
@@ -133,7 +133,7 @@
      "no": "十四",
      "title": "少年读",
      "start": 15137,
-     "end": 15815
+     "end": 15942
     }
    ]
   }

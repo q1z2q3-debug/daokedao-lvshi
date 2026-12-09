@@ -33,8 +33,8 @@ for src in sorted(glob.glob('book/LS[0-9][0-9][0-9]-*.md')):
         return ('**图二 · 义理图**：%s　[原图 SVG（raw）](%sassets/fig/%s)'
                 % (cap, RAW, slug))
 
-    body = re.sub(r'\{\{story:(gz[\w-]+)\|([^}]*)\}\}', story, body)
-    body = re.sub(r'\{\{fig:(gz[\w-]+)\|([^}]*)\}\}', fig, body)
+    body = re.sub(r'\{\{story:(ls[\w-]+)\|([^}]*)\}\}', story, body)
+    body = re.sub(r'\{\{fig:(ls[\w-]+)\|([^}]*)\}\}', fig, body)
 
     dst = os.path.join('book/ascii', cid + '.md')
     open(dst, 'w', encoding='utf-8').write(body)
