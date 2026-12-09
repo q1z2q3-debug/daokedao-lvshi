@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 三直</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 论式图　GUANZI</div>
+    <h1>三直</h1>
+    <div class="sub">LS024　卷五 六论｜经文见《吕氏春秋·贵直论·贵直》</div>
+  </div>
+<div class="meta"><div><b>时</b><span>战国</span></div><div><b>地</b><span>齐·晋</span></div><div><b>体</b><span>四段·直言论</span></div><div><b>眼</b><span>贵士为直言·障源求水·能意·狐援·烛过</span></div></div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">01</span><h2>一　立纲</h2><span class="when">开篇</span></div>
+  <div class="scene">
+    <p>贤主所贵莫如士。所以贵士，为其直言也。</p>
+    <p>言直则枉者见矣。</p>
+    <div class="dlg"><span class="who">经文</span><span class="say">「是障其源而欲其水也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>直言不是「态度」，是「照妖镜」——歪的一照就出。</div>
+  <div class="src"><b>史源</b>《吕氏春秋·贵直》第一节</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">02</span><h2>二　能意</h2><span class="when">第二节</span></div>
+  <div class="scene">
+    <p>宣王曰：寡人闻子好直，有之乎？</p>
+    <p>对曰：好直之士，家不处乱国，身不见污君；意恶能直？</p>
+    <div class="dlg"><span class="who">经文</span><span class="say">「将以彰其所好耶？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>用「我不配」三字，把「你不配」全说了——判断权交出去，话一句没少。</div>
+  <div class="src"><b>史源</b>《吕氏春秋·贵直》第二节</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">03</span><h2>三　狐援（上）</h2><span class="when">第三节</span></div>
+  <div class="scene">
+    <p>殷之鼎陈于周之廷，其社盖于周之屏。</p>
+    <p>亡国之器陈于廷，所以为戒。</p>
+    <div class="dlg"><span class="who">经文</span><span class="say">「无使齐之大吕陈之廷，无使太公之社盖之屏。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>三个「无使」：器物、社稷、音——一层比一层重。</div>
+  <div class="src"><b>史源</b>《吕氏春秋·贵直》第三节</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>四　狐援（下）</h2><span class="when">第三节</span></div>
+  <div class="scene">
+    <p>狐援出而哭国三日：先出也衣纻，后出也满囹圄。</p>
+    <p>齐王曰：行法！吏陈斧质于东闾，不欲杀之而欲去之。</p>
+    <div class="dlg"><span class="who">经文</span><span class="say">「殷有比干，吴有子胥，齐有狐援。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>死前还在「算名」：把自己排进死谏者的谱系，极冷也极烈。</div>
+  <div class="src"><b>史源</b>《吕氏春秋·贵直》第三节</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>五　危言之辨</h2><span class="when">第三节</span></div>
+  <div class="scene">
+    <p>狐援非乐斮也，国已乱矣，上已悖矣，哀社稷与民人。</p>
+    <p>出若言非平论也，将以救败也，固嫌于危。</p>
+    <div class="dlg"><span class="who">经文</span><span class="say">「固嫌于危。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>把「危言」的合法性说清了：为救败，故危——但自知其危。</div>
+  <div class="src"><b>史源</b>《吕氏春秋·贵直》第三节</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">06</span><h2>六　烛过（上）</h2><span class="when">末节</span></div>
+  <div class="scene">
+    <p>简子自将兵，居屏蔽犀橹之下，鼓之而士不起。</p>
+    <p>简子投桴叹曰：士之速弊一若此乎！</p>
+    <div class="dlg"><span class="who">经文</span><span class="say">「亦有君不能耳，士何弊之有？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一句话把责任从「士」转到「君」。</div>
+  <div class="src"><b>史源</b>《吕氏春秋·贵直》末节</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">07</span><h2>七　三用此士</h2><span class="when">末节</span></div>
+  <div class="scene">
+    <p>献公五年兼国十九，用此士也。</p>
+    <p>惠公二年淫色暴慢，逊去绛七十，用此士也。文公城濮五败荆人，用此士也。</p>
+    <div class="dlg"><span class="who">经文</span><span class="say">「亦有君不能耳，士何弊之有？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>同一批士，三种结果——不是士变了，是君变了。</div>
+  <div class="src"><b>史源</b>《吕氏春秋·贵直》末节</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">08</span><h2>八　去屏蔽</h2><span class="when">末节</span></div>
+  <div class="scene">
+    <p>简子乃去屏蔽犀橹，立于矢石之所及，一鼓而士毕乘之。</p>
+    <p>简子曰：与吾得革车千乘，不如闻行人烛过之一言。</p>
+    <div class="dlg"><span class="who">经文</span><span class="say">「一言而士皆乐为其上死。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>士兵看的不是话，是「君站在箭能打到的地方」。</div>
+  <div class="src"><b>史源</b>《吕氏春秋·贵直》末节</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 一种德三种面孔：智之直、烈之直、用之直</div><div class="tl-track"><div class="tl-item"><em>一</em><span>立纲</span></div><div class="tl-item"><em>二</em><span>能意</span></div><div class="tl-item"><em>三</em><span>狐援</span></div><div class="tl-item"><em>四</em><span>哭国</span></div><div class="tl-item"><em>五</em><span>危言</span></div><div class="tl-item"><em>六</em><span>烛过</span></div><div class="tl-item"><em>七</em><span>三用</span></div><div class="tl-item"><em>八</em><span>去屏</span></div></div></div>
+<div class="after"><b>余波</b><p>以「言直则枉者见」立纲，能意证「智」，狐援证「烈」，烛过证「用」，三事三态而一德。</p></div>
+<div class="howto"><b>读法</b><ol><li>「言直则枉者见」可当一条检验：真话要能照出问题，不是只说狠话。</li><li>「障源求水」可当一句自省：听不到真话，是自己堵的。</li><li>「意恶能直」可当一句高招：把判断权交出去，话却一句不少。</li><li>「无使齐之大吕陈之廷」可当一句远虑：亡国的征兆，先从「器物外流」起。</li><li>「亦有君不能耳」可当一句担责：别怪人不行，先看自己。</li><li>「去屏蔽犀橹」可当一条带人法：站到风险里，比给赏更管用。</li></ol></div>
+  <div class="foot">本书按：本篇三事三态（智、烈、用），是全书论「谏」最实的一篇；「障其源而欲其水」为听谏之至喻。　润泽说 道可道之吕氏春秋 · LS024</div>
+</div>
+</body>
+</html>

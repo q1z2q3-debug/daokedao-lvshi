@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">贵直：三态</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">言直则枉者见矣；是障其源而欲其水也</text>
+  <rect x="44" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="155" font-size="11.5" fill="#9A4B2A">一　智之直</text>
+  <text x="58" y="175" font-size="11" fill="#3A322A">能意：意恶能直</text>
+  <rect x="272" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="155" font-size="11.5" fill="#9A4B2A">二　烈之直</text>
+  <text x="286" y="175" font-size="11" fill="#3A322A">狐援：比干子胥狐援</text>
+  <rect x="500" y="136" width="216" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="155" font-size="11.5" fill="#9A4B2A">三　用之直</text>
+  <text x="514" y="175" font-size="11" fill="#3A322A">烛过：亦有君不能耳</text>
+  <text x="258" y="170" font-size="13" fill="#C9BFAC">→</text>
+  <text x="488" y="170" font-size="13" fill="#C9BFAC">→</text>
+
+  <text x="44" y="216" font-size="12" fill="#9A4B2A" letter-spacing="2">死前还在算名，极冷也极烈</text>
+  <text x="44" y="238" font-size="11.5" fill="#3A322A">言直则枉者见矣</text>
+  <text x="44" y="258" font-size="11.5" fill="#3A322A">是障其源而欲其水也，水奚自至</text>
+  <text x="44" y="278" font-size="11.5" fill="#3A322A">出若言非平论也，将以救败也</text>
+  <text x="44" y="298" font-size="11.5" fill="#3A322A">与吾得革车千乘也，不如闻行人烛过之一言</text>
+  <rect x="44" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="344" font-size="11.5" fill="#9A4B2A">两判词</text>
+  <text x="58" y="364" font-size="11" fill="#3A322A">先出也衣纻／后出也满囹圄</text>
+  <text x="58" y="384" font-size="11" fill="#8A7E6D">亡国时百姓的两种命</text>
+  <rect x="396" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="344" font-size="11.5" fill="#9A4B2A">三用此士</text>
+  <text x="410" y="364" font-size="11" fill="#3A322A">献公兼国十九／惠公逊绛七十／文公五败荆人</text>
+  <text x="410" y="384" font-size="11" fill="#8A7E6D">士未变，君变</text>
+
+  <text x="44" y="418" font-size="11" fill="#8A7E6D">一言而士皆乐为其上死。</text>
+
+  <line x1="44" y1="432" x2="716" y2="432" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="456" font-size="15.5" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">贤主所贵莫如士</text>
+  <text x="380" y="478" font-size="12" fill="#7C6D5C" text-anchor="middle">LS024 · 卷五 六论 · 贵直论·贵直</text>
+</svg>
