@@ -27,7 +27,7 @@
 - 索引：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-lvshi/main/book/index.json
 - 逐篇源文：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-lvshi/main/book/ascii/LS001.md … LS053.md
 - 站点卷首：https://q1z2q3-debug.github.io/daokedao-lvshi/book.html
-- 版本：v0.1.6；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
+- 版本：v0.1.7；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
 
 ## 逐篇（源文）
 
@@ -39,3 +39,7 @@
 - LS003 卷一·去私— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-lvshi/main/book/ascii/LS003.md
 - LS004 卷一·当染— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-lvshi/main/book/ascii/LS004.md
 - LS005 卷一·尽数— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-lvshi/main/book/ascii/LS005.md
+
+### 卷二（1 章）
+
+- LS006 卷二·劝学— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-lvshi/main/book/ascii/LS006.md
