@@ -27,7 +27,7 @@
 - 索引：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-lvshi/main/book/index.json
 - 逐篇源文：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-lvshi/main/book/ascii/LS001.md … LS053.md
 - 站点卷首：https://q1z2q3-debug.github.io/daokedao-lvshi/book.html
-- 版本：v0.1.29；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
+- 版本：v0.1.30；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
 
 ## 逐篇（源文）
 
@@ -65,9 +65,10 @@
 - LS020 卷四·审分— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-lvshi/main/book/ascii/LS020.md
 - LS021 卷四·恃君— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-lvshi/main/book/ascii/LS021.md
 
-### 卷五（4 章）
+### 卷五（5 章）
 
 - LS022 卷五·不苟— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-lvshi/main/book/ascii/LS022.md
 - LS023 卷五·察传— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-lvshi/main/book/ascii/LS023.md
 - LS024 卷五·贵直— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-lvshi/main/book/ascii/LS024.md
 - LS025 卷五·似顺— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-lvshi/main/book/ascii/LS025.md
+- LS026 卷五·上农— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-lvshi/main/book/ascii/LS026.md

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 本教</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 论式图　GUANZI</div>
+    <h1>本教</h1>
+    <div class="sub">LS026　卷五 六论｜经文见《吕氏春秋·士容论·上农》</div>
+  </div>
+<div class="meta"><div><b>时</b><span>战国末</span></div><div><b>地</b><span>秦</span></div><div><b>体</b><span>五段·农政论</span></div><div><b>眼</b><span>贵其志·朴重产复·男女贸功·敬时爱日·三夺时</span></div></div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">01</span><h2>一　贵其志</h2><span class="when">开篇</span></div>
+  <div class="scene">
+    <p>古先圣王之所以导其民者，先务于农。</p>
+    <p>民农非徒为地利也，贵其志也。</p>
+    <div class="dlg"><span class="who">经文</span><span class="say">「贵其志也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>农政的落点是「志」，不是「粮」——全书最深的一处农政哲学。</div>
+  <div class="src"><b>史源</b>《吕氏春秋·上农》第一节</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">02</span><h2>二　三德</h2><span class="when">第一节</span></div>
+  <div class="scene">
+    <p>民农则朴，朴则易用，易用则边境安，主位尊。</p>
+    <p>民农则重，重则少私义，少私义则公法立。</p>
+    <div class="dlg"><span class="who">经文</span><span class="say">「民农则其产复，重徙，死其处而无二虑。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>「重徙」二字是全篇的真目的：有田的人不走。</div>
+  <div class="src"><b>史源</b>《吕氏春秋·上农》第一节</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">03</span><h2>三　三病</h2><span class="when">第一节</span></div>
+  <div class="scene">
+    <p>舍本而事末则不令，不可以守，不可以战。</p>
+    <p>其产约则轻迁徙，有患皆有远志，无有居心。</p>
+    <div class="dlg"><span class="who">经文</span><span class="say">「好智则多诈，多诈则巧法令，以是为非，以非为是。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>所斥的是「巧于规避」，不是「智」本身。</div>
+  <div class="src"><b>史源</b>《吕氏春秋·上农》第一节</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>四　本教</h2><span class="when">第二节</span></div>
+  <div class="scene">
+    <p>后稷曰：所以务耕织者，以为本教也。</p>
+    <p>天子亲率诸侯耕帝籍田，后妃率九嫔蚕于郊。</p>
+    <div class="dlg"><span class="who">经文</span><span class="say">「丈夫不织而衣，妇人不耕而食，男女贸功以长生。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>男女交换各自的功业以长久地活——全书最朴素的分工表述。</div>
+  <div class="src"><b>史源</b>《吕氏春秋·上农》第二节</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>五　敬时爱日</h2><span class="when">第三节</span></div>
+  <div class="scene">
+    <p>非老不休，非疾不息，非死不舍。</p>
+    <p>上田夫食九人，下田夫食五人，可以益不可损。</p>
+    <div class="dlg"><span class="who">经文</span><span class="say">「一人治之，十人食之。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>三个「非…不…」，把「勤」逼到极限；一个数字，把「实」落到地。</div>
+  <div class="src"><b>史源</b>《吕氏春秋·上农》第三节</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">06</span><h2>六　三禁</h2><span class="when">第四节</span></div>
+  <div class="scene">
+    <p>不兴土功，不作师徒，庶人不冠弁、娶妻、嫁女、享祀。</p>
+    <p>野禁有五：农不敢行贾，不敢为异事。</p>
+    <div class="dlg"><span class="who">经文</span><span class="say">「为害于时也；以安农也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>全部禁令的目的只有两个字：「安农」。</div>
+  <div class="src"><b>史源</b>《吕氏春秋·上农》第四节</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">07</span><h2>七　三夺时</h2><span class="when">末节</span></div>
+  <div class="scene">
+    <p>夺之以土功是谓稽；夺之以水事是谓籥；夺之以兵事是谓厉。</p>
+    <p>数夺民时，大饥乃来。</p>
+    <div class="dlg"><span class="who">经文</span><span class="say">「数夺民时，大饥乃来。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>八个字，是全篇判词。</div>
+  <div class="src"><b>史源</b>《吕氏春秋·上农》末节</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">08</span><h2>八　寝耒</h2><span class="when">末句</span></div>
+  <div class="scene">
+    <p>野有寝耒，或谈或歌，旦则有昏，丧粟甚多。</p>
+    <p>皆知其末，莫知其本真。</p>
+    <div class="dlg"><span class="who">经文</span><span class="say">「皆知其末，莫知其本真。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>全书最后一句：讲大道的一本书，最后说「本真」在田里。</div>
+  <div class="src"><b>史源</b>《吕氏春秋·上农》末节</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 从「志」起，到「本真」收：中间是制度、数字、禁令</div><div class="tl-track"><div class="tl-item"><em>一</em><span>贵志</span></div><div class="tl-item"><em>二</em><span>三德</span></div><div class="tl-item"><em>三</em><span>三病</span></div><div class="tl-item"><em>四</em><span>本教</span></div><div class="tl-item"><em>五</em><span>敬时</span></div><div class="tl-item"><em>六</em><span>三禁</span></div><div class="tl-item"><em>七</em><span>夺时</span></div><div class="tl-item"><em>八</em><span>本真</span></div></div></div>
+<div class="after"><b>余波</b><p>以「贵其志」立纲，三德三病对举，后稷本教立制度，敬时爱日立勤与量，三重禁立「安农」，三夺时收「大饥乃来」，末句落「本真」。</p></div>
+<div class="howto"><b>读法</b><ol><li>「贵其志」可当一条用人观：看产出，也看它养出什么人。</li><li>「重徙，死其处而无二虑」可当一句洞察：有产者不迁。</li><li>「一人治之，十人食之」可当一个尺度：一个人的活能养几个人。</li><li>「以安农也」可当一句提醒：所有禁令的目的应是「安」，不是「控」。</li><li>「数夺民时，大饥乃来」可当一句警：反复打断，比一次打击更致命。</li><li>「皆知其末，莫知其本真」可当一句自问：我追的是末，还是本？</li></ol></div>
+  <div class="foot">本书按：本篇为全书唯一「农政专论」，也是二十六格收梢——一部讲大道的书，最后说「本真」在田里。　润泽说 道可道之吕氏春秋 · LS026</div>
+</div>
+</body>
+</html>
