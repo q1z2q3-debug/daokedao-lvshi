@@ -1,13 +1,13 @@
 {
  "book": "润泽说 道可道之吕氏春秋",
- "version": "0.1.4",
- "count": 4,
+ "version": "0.1.5",
+ "count": 5,
  "total": 25,
  "license": "CC BY-NC-SA 4.0",
  "author": "润泽（Runze）",
  "full": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-lvshi/main/book/FULL.md",
- "full_bytes": 61789,
- "section_total": 56,
+ "full_bytes": 76373,
+ "section_total": 70,
  "sections": [
   "章旨",
   "原文",
@@ -25,7 +25,7 @@
   "少年读"
  ],
  "pian": {
-  "卷一": 4
+  "卷一": 5
  },
  "chapters": [
   {
@@ -461,6 +461,115 @@
      "title": "少年读",
      "start": 61083,
      "end": 61789
+    }
+   ]
+  },
+  {
+   "id": "LS005",
+   "slug": "ls005",
+   "pian": "卷一",
+   "pian_no": 1,
+   "zhang_no": 1,
+   "title": "卷一·尽数",
+   "section_count": 14,
+   "题目": "",
+   "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-lvshi/main/book/ascii/LS005.md",
+   "md_raw": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-lvshi/main/book/ascii/LS005.md",
+   "page": "https://q1z2q3-debug.github.io/daokedao-lvshi/ch/ls005.html",
+   "page_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-lvshi/main/docs/ch/ls005.html",
+   "story": "https://q1z2q3-debug.github.io/daokedao-lvshi/fig/ls005a.html",
+   "story_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-lvshi/main/docs/fig/ls005a.html",
+   "fig": "https://q1z2q3-debug.github.io/daokedao-lvshi/assets/fig/ls005b-qu-hai-san-zu.svg",
+   "fig_raw_svg": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-lvshi/main/assets/fig/ls005b-qu-hai-san-zu.svg",
+   "fig_width": 760,
+   "fig_height": 540,
+   "story_min_height": 1560,
+   "full_start": 61789,
+   "full_end": 76373,
+   "sections_index": [
+    {
+     "no": "一",
+     "title": "章旨",
+     "start": 61816,
+     "end": 63562
+    },
+    {
+     "no": "二",
+     "title": "原文（全录）",
+     "start": 63562,
+     "end": 65375
+    },
+    {
+     "no": "三",
+     "title": "校勘与句读",
+     "start": 65375,
+     "end": 67267
+    },
+    {
+     "no": "四",
+     "title": "字义",
+     "start": 67267,
+     "end": 67704
+    },
+    {
+     "no": "五",
+     "title": "今译",
+     "start": 67704,
+     "end": 69781
+    },
+    {
+     "no": "六",
+     "title": "篇旨与结构",
+     "start": 69781,
+     "end": 70485
+    },
+    {
+     "no": "七",
+     "title": "义理四论与反证",
+     "start": 70485,
+     "end": 72335
+    },
+    {
+     "no": "八",
+     "title": "吕学之辨",
+     "start": 72335,
+     "end": 73351
+    },
+    {
+     "no": "九",
+     "title": "名物与制度",
+     "start": 73351,
+     "end": 73711
+    },
+    {
+     "no": "十",
+     "title": "时代之问",
+     "start": 73711,
+     "end": 74243
+    },
+    {
+     "no": "十一",
+     "title": "跨典",
+     "start": 74243,
+     "end": 74879
+    },
+    {
+     "no": "十二",
+     "title": "真伪与晚出",
+     "start": 74879,
+     "end": 75434
+    },
+    {
+     "no": "十三",
+     "title": "双卡",
+     "start": 75434,
+     "end": 75682
+    },
+    {
+     "no": "十四",
+     "title": "少年读",
+     "start": 75682,
+     "end": 76373
     }
    ]
   }
