@@ -27,7 +27,7 @@
 - 索引：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-lvshi/main/book/index.json
 - 逐篇源文：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-lvshi/main/book/ascii/LS001.md … LS053.md
 - 站点卷首：https://q1z2q3-debug.github.io/daokedao-lvshi/book.html
-- 版本：v0.1.22；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
+- 版本：v0.1.23；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
 
 ## 逐篇（源文）
 
@@ -57,8 +57,9 @@
 - LS015 卷三·士节— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-lvshi/main/book/ascii/LS015.md
 - LS016 卷三·序意— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-lvshi/main/book/ascii/LS016.md
 
-### 卷四（3 章）
+### 卷四（4 章）
 
 - LS017 卷四·有始— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-lvshi/main/book/ascii/LS017.md
 - LS018 卷四·察今— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-lvshi/main/book/ascii/LS018.md
 - LS019 卷四·先识— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-lvshi/main/book/ascii/LS019.md
+- LS020 卷四·审分— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-lvshi/main/book/ascii/LS020.md
