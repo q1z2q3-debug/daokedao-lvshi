@@ -1,11 +1,11 @@
 cff-version: 1.2.0
-title: "润泽说 道可道之管子"
+title: "润泽说 道可道之吕氏春秋"
 type: book
 authors:
   - family-names: 乔
     given-names: 忠
     alias: 润泽（Runze）
-version: 0.1.0
+version: 0.1.31
 date-released: 2026-12-09
 license: CC-BY-NC-SA-4.0
 repository-code: https://github.com/q1z2q3-debug/daokedao-guanzi
