@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">音律：以律系月</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">先立十二律相生之法，再以律系月、以月系政</text>
+  <rect x="44" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="155" font-size="11.5" fill="#9A4B2A">一　律有相生</text>
+  <text x="58" y="175" font-size="11" fill="#3A322A">三分损益</text>
+  <rect x="272" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="155" font-size="11.5" fill="#9A4B2A">二　以律系月</text>
+  <text x="286" y="175" font-size="11" fill="#3A322A">月各有政</text>
+  <rect x="500" y="136" width="216" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="155" font-size="11.5" fill="#9A4B2A">三　律与政通</text>
+  <text x="514" y="175" font-size="11" fill="#3A322A">时令即法度</text>
+  <text x="258" y="170" font-size="13" fill="#C9BFAC">→</text>
+  <text x="488" y="170" font-size="13" fill="#C9BFAC">→</text>
+
+  <text x="44" y="216" font-size="12" fill="#9A4B2A" letter-spacing="2">音律之纪</text>
+  <text x="44" y="238" font-size="11.5" fill="#3A322A">黄钟生林钟，辗转相生至于仲吕</text>
+  <text x="44" y="258" font-size="11.5" fill="#3A322A">益之一分以上生，去其一分以下生</text>
+  <text x="44" y="278" font-size="11.5" fill="#3A322A">春月行德去刑，夏月安壮养侠，秋月修法饬刑，冬月闭藏修纪</text>
+  <text x="44" y="298" font-size="11.5" fill="#3A322A">律定于上，政行于下，乐律历数刑政一系</text>
+  <rect x="44" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="344" font-size="11.5" fill="#9A4B2A">相生之法</text>
+  <text x="58" y="364" font-size="11" fill="#3A322A">三分所生，上下相生</text>
+  <text x="58" y="384" font-size="11" fill="#8A7E6D">十二律环转无穷</text>
+  <rect x="396" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="344" font-size="11.5" fill="#9A4B2A">月政之序</text>
+  <text x="410" y="364" font-size="11" fill="#3A322A">春德·夏养·秋刑·冬藏</text>
+  <text x="410" y="384" font-size="11" fill="#8A7E6D">各顺其时</text>
+
+  <text x="44" y="418" font-size="11" fill="#8A7E6D">取损益相生、以律系时之理，不以今乐律尺强校古律；月政是顺时之宜</text>
+
+  <line x1="44" y1="432" x2="716" y2="432" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="456" font-size="15.5" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">律上下相生以三分損益，月從律而政從月；律不徒數，乃時令之紀。</text>
+  <text x="380" y="478" font-size="12" fill="#7C6D5C" text-anchor="middle">LS046 季夏纪·音律</text>
+</svg>

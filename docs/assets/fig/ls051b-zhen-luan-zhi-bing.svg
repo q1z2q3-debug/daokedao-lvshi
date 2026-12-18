@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">振乱救乱</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">攻无道伐不义，福莫大焉；废救乱之兵，反长无道</text>
+  <rect x="44" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="155" font-size="11.5" fill="#9A4B2A">乱世 上绝下离</text>
+  <text x="58" y="175" font-size="11" fill="#3A322A">天子绝·贤者伏·世主恣行</text>
+  <rect x="272" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="155" font-size="11.5" fill="#9A4B2A">纲常 长有道息无道</text>
+  <text x="286" y="175" font-size="11" fill="#3A322A">赏有义·罚不义</text>
+  <rect x="500" y="136" width="216" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="155" font-size="11.5" fill="#9A4B2A">破说 攻伐救守一实</text>
+  <text x="514" y="175" font-size="11" fill="#3A322A">取舍人异，悖诬之士虽辨无用</text>
+  <text x="258" y="170" font-size="13" fill="#C9BFAC">→</text>
+  <text x="488" y="170" font-size="13" fill="#C9BFAC">→</text>
+
+  <text x="44" y="216" font-size="12" fill="#9A4B2A" letter-spacing="2">振乱之辨：一明民望，二立纲常，三攻不义</text>
+  <text x="44" y="238" font-size="11.5" fill="#3A322A">义兵至，则世主不能有其民</text>
+  <text x="44" y="258" font-size="11.5" fill="#3A322A">长有道而息无道，赏有义而罚不义</text>
+  <text x="44" y="278" font-size="11.5" fill="#3A322A">攻无道而伐不义，则福莫大焉</text>
+  <text x="44" y="298" font-size="11.5" fill="#3A322A">禁之者，穷汤武之事，遂桀纣之过</text>
+  <rect x="44" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="344" font-size="11.5" fill="#9A4B2A">赏罚倒置之局</text>
+  <text x="58" y="364" font-size="11" fill="#3A322A">无道存者赏之，有道穷者罚之</text>
+  <text x="58" y="384" font-size="11" fill="#8A7E6D">赏不善而罚善，欲治不亦难乎</text>
+  <rect x="396" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="344" font-size="11.5" fill="#9A4B2A">救乱之兵不可废</text>
+  <text x="410" y="364" font-size="11" fill="#3A322A">诛暴君而振苦民</text>
+  <text x="410" y="384" font-size="11" fill="#8A7E6D">废兵则无道者长、有道者穷</text>
+
+  <text x="44" y="418" font-size="11" fill="#8A7E6D">本篇与荡兵、禁塞、怀宠同出孟秋义兵一组</text>
+
+  <line x1="44" y1="432" x2="716" y2="432" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="456" font-size="15.5" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">义兵以诛暴君而振苦民；废救乱之兵，终使无道者长、有道者穷</text>
+  <text x="380" y="478" font-size="12" fill="#7C6D5C" text-anchor="middle">LS051 振乱</text>
+</svg>

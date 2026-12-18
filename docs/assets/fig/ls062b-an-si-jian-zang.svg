@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">安死：俭合为安</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">厚葬非所以安死，适以发墓辱亲；俭节合葬，乃为死者虑</text>
+  <rect x="44" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="155" font-size="11.5" fill="#9A4B2A">一　破示富之葬</text>
+  <text x="58" y="175" font-size="11" fill="#3A322A">丘垄若山林都邑</text>
+  <rect x="272" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="155" font-size="11.5" fill="#9A4B2A">二　无不抇之墓</text>
+  <text x="286" y="175" font-size="11" fill="#3A322A">国亡则墓发，理势必然</text>
+  <rect x="500" y="136" width="216" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="155" font-size="11.5" fill="#9A4B2A">三　先王之葬</text>
+  <text x="514" y="175" font-size="11" fill="#3A322A">俭·合·同，皆为死者虑</text>
+  <text x="258" y="170" font-size="13" fill="#C9BFAC">→</text>
+  <text x="488" y="170" font-size="13" fill="#C9BFAC">→</text>
+
+  <text x="44" y="216" font-size="12" fill="#9A4B2A" letter-spacing="2">安死之辨</text>
+  <text x="44" y="238" font-size="11.5" fill="#3A322A">死者视万岁犹一瞬，以百六十为无穷之虑，其情必不当</text>
+  <text x="44" y="258" font-size="11.5" fill="#3A322A">石铭自书珠玉宝器甚多，人皆笑其大惑</text>
+  <text x="44" y="278" font-size="11.5" fill="#3A322A">自古及今，未有不亡之国，是无不抇之墓</text>
+  <text x="44" y="298" font-size="11.5" fill="#3A322A">尧葬谷林通树，舜葬纪市不变肆，禹葬会稽不烦人徒</text>
+  <rect x="44" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="344" font-size="11.5" fill="#9A4B2A">厚葬之祸</text>
+  <text x="58" y="364" font-size="11" fill="#3A322A">奸邪盗贼视名丘大墓，日夜抇之</text>
+  <text x="58" y="384" font-size="11" fill="#8A7E6D">爱之而反危之</text>
+  <rect x="396" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="344" font-size="11.5" fill="#9A4B2A">俭葬之安</text>
+  <text x="410" y="364" font-size="11" fill="#3A322A">葬山林合乎山林，葬阪隰同乎阪隰</text>
+  <text x="410" y="384" font-size="11" fill="#8A7E6D">发则必辱，俭则不发</text>
+
+  <text x="44" y="418" font-size="11" fill="#8A7E6D">戒厚葬明俭葬，非薄亲弃亲；俭是不藏宝器不崇高垄，同是就地安之</text>
+
+  <line x1="44" y1="432" x2="716" y2="432" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="456" font-size="15.5" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">厚葬所以爱亲，适以辱亲；俭合乃为真爱。</text>
+  <text x="380" y="478" font-size="12" fill="#7C6D5C" text-anchor="middle">LS062 孟冬纪·安死</text>
+</svg>

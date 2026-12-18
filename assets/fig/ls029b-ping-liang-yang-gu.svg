@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">仲春：平量佐生</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">春气之中，养幼存孤、平狱恤嗣；日月平分之日，先正度量、戒容止</text>
+  <rect x="44" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="155" font-size="11.5" fill="#9A4B2A">一　恤孤缓刑</text>
+  <text x="58" y="175" font-size="11" fill="#3A322A">佐春之生</text>
+  <rect x="272" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="155" font-size="11.5" fill="#9A4B2A">二　高禖祈嗣</text>
+  <text x="286" y="175" font-size="11" fill="#3A322A">礼及后妃</text>
+  <rect x="500" y="136" width="216" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="155" font-size="11.5" fill="#9A4B2A">三　日夜分</text>
+  <text x="514" y="175" font-size="11" fill="#3A322A">正度量，戒容止</text>
+  <text x="258" y="170" font-size="13" fill="#C9BFAC">→</text>
+  <text x="488" y="170" font-size="13" fill="#C9BFAC">→</text>
+
+  <text x="44" y="216" font-size="12" fill="#9A4B2A" letter-spacing="2">仲春之政</text>
+  <text x="44" y="238" font-size="11.5" fill="#3A322A">安萌芽，养幼少，存诸孤</text>
+  <text x="44" y="258" font-size="11.5" fill="#3A322A">省囹圄，去桎梏，无肆掠，止狱讼</text>
+  <text x="44" y="278" font-size="11.5" fill="#3A322A">同度量，钧衡石，角斗桶，正权概</text>
+  <text x="44" y="298" font-size="11.5" fill="#3A322A">祀不用牺牲，以圭璧更皮币</text>
+  <rect x="44" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="344" font-size="11.5" fill="#9A4B2A">佐生之事</text>
+  <text x="58" y="364" font-size="11" fill="#3A322A">恤孤祈嗣，缓刑养胎</text>
+  <text x="58" y="384" font-size="11" fill="#8A7E6D">顺春德而保其生</text>
+  <rect x="396" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="344" font-size="11.5" fill="#9A4B2A">春分之戒</text>
+  <text x="410" y="364" font-size="11" fill="#3A322A">不戒容止，生子不备</text>
+  <text x="410" y="384" font-size="11" fill="#8A7E6D">奋铎告民，必有凶灾</text>
+
+  <text x="44" y="418" font-size="11" fill="#8A7E6D">诸政皆佐生，非求福禳灾；缓刑是春月之节，非纵囚不治</text>
+
+  <line x1="44" y1="432" x2="716" y2="432" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="456" font-size="15.5" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">日夜分之时，平度量、缓刑狱，养幼存孤以佐春生。</text>
+  <text x="380" y="478" font-size="12" fill="#7C6D5C" text-anchor="middle">LS029 仲春纪·仲春纪</text>
+</svg>
