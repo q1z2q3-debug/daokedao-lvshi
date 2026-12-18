@@ -136,7 +136,7 @@ INDEX = """<!DOCTYPE html>
 <style>%s</style>
 </head>
 <body>
-<div class="bar"><div></div><div><span class="bname">润 泽 说 · 道 可 道 之 管 子</span></div></div>
+<div class="bar"><div></div><div><span class="bname">润 泽 说 · 道 可 道 之 吕 氏 春 秋</span></div></div>
 <div class="wrap">
 <h1 class="ch">润泽说 道可道之吕氏春秋</h1>
 <p>《吕氏春秋》一百六十篇：十二纪六十（每纪五篇，纪首一＋四篇）、八览六十三、六论三十六，另《序意》一篇。底本四部丛刊本（汉籍 KR3j0009，含高诱注），经文与注分列。此本一篇一课、一篇一号，每课六层十节（解题、原文、注、疏、分寸、今日读法、与今日何干、校勘、存疑、断语）；图一待图位、图二出义理图。本轮先收十二纪六十，八览六论留后续批次，篇目表内逐篇标「已成／待写」。</p>

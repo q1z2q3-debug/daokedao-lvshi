@@ -1,1 +1,3 @@
+40fea183ebdd355e3c75e944e7b86ffeded9d119b8df6d7852f4f6b9617654cb  daokedao-lvshi.apk
 86edc5a6ec4749a3e39fbc29a5a0b314443b4b18ef7a22486a4447f48ac94080  daokedao-lvshi-v0.1.31.apk
+40fea183ebdd355e3c75e944e7b86ffeded9d119b8df6d7852f4f6b9617654cb  daokedao-lvshi-v0.1.32.apk
